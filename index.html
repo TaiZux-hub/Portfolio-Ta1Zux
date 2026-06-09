@@ -1,0 +1,285 @@
+    <!DOCTYPE html>
+    <html lang="vi" data-theme="dark">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tài Vũ | Creative Developer</title>
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+        
+        <script src="https://unpkg.com/feather-icons"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <div class="noise"></div>
+        <div class="vignette"></div>
+        <div id="canvas-container"><canvas id="bgCanvas"></canvas></div>
+        <div class="cursor-dot"></div>
+        <div class="cursor-circle"></div>
+
+        <button class="theme-toggle-btn hover-trigger" onclick="toggleTheme()" aria-label="Toggle Theme">
+            <i data-feather="moon" id="theme-icon"></i>
+        </button>
+
+        <nav>
+            <a href="#" class="logo hover-trigger">TàiVũ<span style="color:var(--accent)">.</span></a>
+            <div class="nav-items">
+                <a href="#about" class="nav-link hover-trigger">ABOUT</a>
+                <a href="#journey" class="nav-link hover-trigger">JOURNEY</a>
+                <a href="#projects" class="nav-link hover-trigger">PROJECT</a>
+                <a href="#contact" class="nav-link hover-trigger">CONTACT ME :3</a>
+            </div>
+        </nav>
+
+        <section class="section" style="height: 100vh; display: flex; align-items: center;">
+            <div class="container">
+                <p class="scroll-hidden" style="color: var(--accent); margin-bottom: 20px; letter-spacing: 3px; font-weight: 600;">TAI ZUX HERE</p>
+                <h1 class="huge-text hover-trigger scroll-hidden delay-1">
+                    <span>S</span><span>O</span><span>F</span><span>T</span><span>W</span><span>A</span><span>R</span><span>E</span>
+                </h1>
+                <h1 class="huge-text hover-trigger scroll-hidden delay-2" style="margin-top: -20px; margin-left: 5vw;">
+                    <span>E</span><span>N</span><span>G</span><span>I</span><span>N</span><span>E</span><span>E</span><span>R</span>
+                </h1>
+                <p id="typewriter-text" class="typing-cursor scroll-hidden delay-3" style="max-width: 500px; margin-top: 40px; color: var(--text-muted); line-height: 1.6; font-size: 1.1rem; min-height: 3.5em;"></p>
+            </div>
+        </section>
+
+        <div class="marquee-container scroll-hidden">
+            <div class="marquee-content">
+                <span class="marquee-item">JAVASCRIPT</span>
+                <span class="marquee-item">JAVA CORE</span>
+                <span class="marquee-item">REACT.JS</span>
+                <span class="marquee-item">C LANGUAGE</span>
+                <span class="marquee-item">C++</span>
+                <span class="marquee-item">UI/UX</span>
+                <span class="marquee-item">SQL</span>
+                <span class="marquee-item">GIT</span>
+                <span class="marquee-item">JAVASCRIPT</span>
+                <span class="marquee-item">JAVA CORE</span>
+                <span class="marquee-item">REACT.JS</span>
+            </div>
+        </div>
+
+        <section id="about" class="about-section">
+            <div class="about-glow"></div>
+            <div class="container">
+                <h2 class="scroll-hidden" style="font-size: 3rem; margin-bottom: 50px; text-align: center; color: var(--text-main);">WHO AM I?</h2>
+                
+                <div class="bento-grid">
+                    <div class="bento-card hover-trigger scroll-hidden delay-1" style="grid-row: span 2;" data-tilt data-tilt-max="10" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.2">
+                        <div class="bento-content-layer">
+                            <div class="avatar-container hover-trigger">
+                                <img src="./avatar/avatar.jpg" class="profile-pic" alt="Tài Vũ Avatar">
+                            </div>
+                            <h3 class="bento-title" style="font-size: 2rem;">Tài Vũ</h3>
+                            <p class="bento-desc">
+                                Sinh viên năm nhất tại <strong>PTIT</strong> với niềm đam mê cháy bỏng về lập trình. 
+                                <br><br>
+                                Mình bị ám ảnh bởi việc tạo ra những giao diện <span style="color:var(--accent)">hoàn hảo từng pixel</span> và hiệu năng tối ưu. "NO CODE NO LIFE" 
+                            </p>
+                            <div style="margin-top: 30px;">
+                                <a href="#contact" class="btn-big hover-trigger" style="font-size: 1rem; padding: 12px 30px; margin:0;">Kết nối ngay</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card hover-trigger scroll-hidden delay-2" style="text-align: center;" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                        <div class="bento-content-layer">
+                            <h3 class="bento-title" style="justify-content: center;"><i data-feather="code"></i> Thống Kê</h3>
+                            <div style="display: flex; justify-content: space-around; width: 100%; margin-top: 10px;">
+                                <div><div class="stat-number">1+</div><div class="stat-label">Năm Exp</div></div>
+                                <div><div class="stat-number">2+</div><div class="stat-label">Dự án</div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card hover-trigger scroll-hidden delay-3" data-tilt data-tilt-max="15" data-tilt-speed="400">
+                        <div class="bento-content-layer">
+                            <h3 class="bento-title"><i data-feather="target"></i> Mục tiêu</h3>
+                            <ul style="list-style: none; color: var(--text-muted); line-height: 2;">
+                                <li>✓ Trở thành Fullstack Developer</li>
+                                <li>✓ Đóng góp vào Open Source</li>
+                                <li>✓ Học thêm về AI & Machine Learning</li>
+                                <li>✓ Phát triển nền công nghệ tại Việt Nam</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bento-card hover-trigger scroll-hidden delay-3" style="grid-column: 1 / -1;" data-tilt data-tilt-max="5" data-tilt-speed="400">
+                        <div class="bento-content-layer">
+                            <h3 class="bento-title" style="justify-content: center;"><i data-feather="heart"></i> Sở Thích & Đam Mê</h3>
+                            <div class="hobbies-wrapper">
+                                
+                                <div class="hobby-tag hobby-soccer hover-trigger">
+                                    <i data-feather="dribbble"></i> Đá Banh
+                                </div>
+
+                                <div class="hobby-tag hobby-game hover-trigger">
+                                    <i data-feather="monitor"></i> Chơi Game
+                                </div>
+
+                                <div class="hobby-tag hobby-music hover-trigger">
+                                    <i data-feather="headphones"></i> Nghe Nhạc
+                                </div>
+
+                                <div class="hobby-tag hobby-drive hover-trigger">
+                                    <i data-feather="navigation"></i> Lái Xe
+                                </div>
+
+                                <div class="hobby-tag hobby-code hover-trigger">
+                                    <i data-feather="terminal"></i> Coding
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-hidden delay-3">
+                    <h3 style="text-align:center; color:var(--text-main); margin-bottom:40px; font-size:1.8rem; letter-spacing:2px;">TECHNICAL PROFICIENCY</h3>
+                    <div class="skills-proficiency">
+                        <div>
+                            <div class="skill-bar-wrapper hover-trigger" style="--target-width: 89%">
+                                <div class="skill-info"><span>Python</span><span class="counter" data-target="89">0%</span></div>
+                                <div class="skill-track"><div class="skill-fill"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper hover-trigger" style="--target-width: 85%">
+                                <div class="skill-info"><span>C++</span><span class="counter" data-target="85">0%</span></div>
+                                <div class="skill-track"><div class="skill-fill"></div></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="skill-bar-wrapper hover-trigger" style="--target-width: 87%">
+                                <div class="skill-info"><span>HTML / CSS</span><span class="counter" data-target="87">0%</span></div>
+                                <div class="skill-track"><div class="skill-fill"></div></div>
+                            </div>
+                            <div class="skill-bar-wrapper hover-trigger" style="--target-width: 90%">
+                                <div class="skill-info"><span>Java Script</span><span class="counter" data-target="70">0%</span></div>
+                                <div class="skill-track"><div class="skill-fill"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="journey" class="section">
+            <div class="container">
+                <h2 class="scroll-hidden" style="font-size: 2.5rem; margin-bottom: 60px; color: var(--text-main); text-align: center;">MY JOURNEY</h2>
+                <div class="timeline">
+                    <div class="timeline-item scroll-hidden delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content hover-trigger">
+                            <h3 class="timeline-title">Bắt đầu hành trình</h3>
+                            <p class="timeline-desc">Bắt đầu tự học lập trình (Học Code). Làm quen với các khái niệm cơ bản về tư duy máy tính và ngôn ngữ lập trình.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item scroll-hidden delay-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content hover-trigger">
+                            <h3 class="timeline-title">Sinh viên Đại học</h3>
+                            <p class="timeline-desc">Chính thức trở thành sinh viên năm nhất <strong>Học viện Công nghệ Bưu chính Viễn thông (PTIT)</strong> - Chuyên ngành Công nghệ Thông tin.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item scroll-hidden delay-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-content hover-trigger">
+                            <h3 class="timeline-title">Sinh viên Đại học</h3>
+                            <p class="timeline-desc"> Năm 2026 đánh dấu bước tiến quan trọng trên hành trình trở thành Developer của mình.
+                            Trong năm này, mình đã hoàn thành và thực hành các kiến thức nền tảng về
+                            <strong>Python</strong>,
+                            <strong>Database (SQL)</strong>,
+                            <strong>HTML</strong>,
+                            <strong>CSS</strong> và
+                            <strong>JavaScript</strong>.
+                            Đây là những viên gạch đầu tiên giúp mình xây dựng tư duy lập trình, phát triển các dự án web và chuẩn bị cho mục tiêu trở thành một Fullstack Developer trong tương lai.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item scroll-hidden delay-4">
+                        <div class="timeline-dot" style="border-color: #666; box-shadow: none; animation: none;"></div>
+                        <div class="timeline-year" style="color: #666;">2027</div>
+                        <div class="timeline-content hover-trigger" style="border-style: dashed;">
+                            <h3 class="timeline-title">Loading...</h3>
+                            <p class="timeline-desc">Đang cập nhật những cột mốc tiếp theo. Tương lai đang chờ phía trước.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <a href="https://taizux-hub.github.io/Giang_Sinh/" target="_blank" class="project-link">
+                <div class="project-item hover-trigger scroll-hidden delay-1">
+                    <div class="p-info">
+                        <h3>christmas tree</h3>
+                        <p class="p-tags">Frontend / UX Design</p>
+                    </div>
+
+                    <div class="p-arrow">
+                        <i data-feather="arrow-up-right" size="40"></i>
+                    </div>
+
+                    <div class="p-image">
+                        <img src="./picture project/Love christmas.avif" 
+                            alt="christmas tree">
+                    </div>
+                </div>
+            </a>
+            <a href="https://taizux-hub.github.io/Casino/" target="_blank" class="project-link">
+                <div class="project-item hover-trigger scroll-hidden delay-2">
+                    <div class="p-info">
+                        <h3>Casino Mini</h3>
+                        <p class="p-tags">Java Swing / Algorithm</p>
+                    </div>
+                <div class="p-arrow">
+                        <i data-feather="arrow-up-right" size="40"></i>
+                </div>
+                <div class="p-image">
+                        <img src="./picture project/Casino.png" alt="Casino project">
+                </div>
+                </div>
+            </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="scroll-hidden">
+            <h2 style="font-size: 3rem; margin-bottom: 20px;">Sẵn sàng hợp tác?</h2>
+            <p style="color: var(--text-muted); margin-bottom: 40px; max-width: 500px;">
+                Đừng ngần ngại liên hệ với tôi. Hãy cùng nhau biến những ý tưởng điên rồ thành hiện thực.
+            </p>
+
+            <a href="mailto:vuhuutai2007@gmail.com" class="btn-big hover-trigger">Gửi Email Ngay</a>
+
+            <div class="social-group">
+                <a href="https://github.com/TaiZux-hub" target="_blank" class="social-link hover-trigger">
+                    <i data-feather="github" width="30" height="30"></i><span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/t%C3%A0i-v%C5%A9-h%E1%BB%AFu-901497394/" target="_blank" class="social-link hover-trigger">
+                    <i data-feather="linkedin" width="30" height="30"></i><span>LinkedIn</span>
+                </a>
+                <a href="https://www.facebook.com/gaming.sparts" target="_blank" class="social-link hover-trigger">
+                    <i data-feather="facebook" width="30" height="30"></i><span>Facebook</span>
+                </a>
+                <a href="mailto:vuhuutai2007@gmail.com" class="social-link hover-trigger">
+                    <i data-feather="mail" width="30" height="30"></i><span>Gmail</span>
+                </a>
+            </div>
+
+            <p style="margin-top: 80px; color: var(--text-muted); font-size: 0.8rem;">
+                © 2025 Tài Vũ. Designed with <span style="color:var(--accent)">Passion</span>.
+            </p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
